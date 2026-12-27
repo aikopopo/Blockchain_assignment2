@@ -1,0 +1,32 @@
+{
+  "blocks": [
+    {
+      "header": {
+        "number": 0,
+        "time": 1798388847,
+        "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "merkle_root": "7fa8fabac567014277414605cd6b9fb0fc1cf83cfde66780bda1e0bf40b15035",
+        "validator": "genesis",
+        "signature": null
+      },
+      "hash": "3d3d803331e1894d6dcb97b0059310af12c60fbb4153cd02af1c73b006aae5d9",
+      "transactions": [
+        {
+          "type": "genesis",
+          "inputs": [],
+          "outputs": [
+            {
+              "address": "10001:b666472d559a6d997307040701bc378979d855db00d1568935bb0de67eb171a56c980fedfb71881c6e500fafd664ea89dd20fea0375067dcd070747275bafbc5",
+              "amount": 50,
+              "locked": true
+            }
+          ],
+          "note": "start",
+          "timestamp": 1798388847,
+          "id": "61188cea81d11e8c7588ac31cd389f119e7398d965f145e54776447d133f0995"
+        }
+      ]
+    }
+  ],
+  "pending": []
+}

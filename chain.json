@@ -1,0 +1,50 @@
+{
+  "blocks": [
+    {
+      "header": {
+        "number": 0,
+        "time": 1797794042,
+        "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "merkle_root": "b05a710b6ed11703947f05dd4cb89680b191bfda089110968cf238ba1335c728",
+        "miner": "genesis",
+        "nonce": 0
+      },
+      "hash": "9e6af1ba7c0b5afb4ab2c9eb5b34840da1df5ef88db9d983d64d07ad22dd35d4",
+      "records": [
+        "Genesis: Blockchain Technologies 1, Assignment 1"
+      ]
+    },
+    {
+      "header": {
+        "number": 1,
+        "time": 1797794052,
+        "prev_hash": "9e6af1ba7c0b5afb4ab2c9eb5b34840da1df5ef88db9d983d64d07ad22dd35d4",
+        "merkle_root": "2e3dabdea7adff37275aa373cae7fe28d86bcf1f33b2de00a9974cd774967615",
+        "miner": "Aiko",
+        "nonce": 89
+      },
+      "hash": "00d150488bf2d4651aff14d942ca3df70bbb288066b40e4ab3f87974060ca463",
+      "records": [
+        "reward  -> Aiko: 50"
+      ]
+    },
+    {
+      "header": {
+        "number": 2,
+        "time": 1797797029,
+        "prev_hash": "00d150488bf2d4651aff14d942ca3df70bbb288066b40e4ab3f87974060ca463",
+        "merkle_root": "50dd31e8c50a7a752de08106d8c7a50d589306dc05dc16996dba2642bb6bb984",
+        "miner": "Miner1",
+        "nonce": 250
+      },
+      "hash": "0017a9e8d4eaeda0f1bb9fa16e669b336f0ba6e57e28b559c381b1ee3fd8c167",
+      "records": [
+        "reward  -> Miner1: 50",
+        "Alice -> Bob: 3000",
+        "Bob -> Carol: 10",
+        "Carol -> Alice: 5"
+      ]
+    }
+  ],
+  "pending": []
+}
